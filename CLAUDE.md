@@ -1,6 +1,6 @@
 # Sicamore World
 
-> **ARCHIVED (2026-12-21).** The site root is now the Sicamore "Halfway There EP" splash page (`index.html`, `favicon.*`, `apple-touch-icon.png`, `photo.jpg`, `share.jpg`).
+> **ARCHIVED (2026-12-21).** The site root is now the Sicamore "Halfway There EP" splash page (`index.html`, `favicon.*`, `apple-touch-icon.png`, `images/photo.jpg`, `images/share.jpg`).
 > The decoder project below lives intact in `archive/` and is still reachable at `/archive/` (all its paths are relative).
 > The exact pre-archive state is frozen at git tag `archive/decoder-v1` (`git checkout archive/decoder-v1`).
 > File paths in the rest of this document are relative to `archive/`.
