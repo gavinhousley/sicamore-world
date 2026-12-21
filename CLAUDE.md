@@ -1,5 +1,10 @@
 # Sicamore World
 
+> **ARCHIVED (2026-12-21).** The site root is now the Sicamore "Halfway There EP" splash page (`index.html`, `favicon.*`, `apple-touch-icon.png`, `photo.jpg`, `share.jpg`).
+> The decoder project below lives intact in `archive/` and is still reachable at `/archive/` (all its paths are relative).
+> The exact pre-archive state is frozen at git tag `archive/decoder-v1` (`git checkout archive/decoder-v1`).
+> File paths in the rest of this document are relative to `archive/`.
+
 An interactive web experience that simulates decoding cassette tape audio from an Atari 800XL computer. Users hold a physical device playing FSK-encoded audio up to their microphone, and the browser decodes the signal — revealing images across 8 sequential "transmissions."
 
 The piece is a ritual: sound becomes image, the way software once loaded from cassette. Vanilla JS + Web Audio API, no frameworks, no build step.
